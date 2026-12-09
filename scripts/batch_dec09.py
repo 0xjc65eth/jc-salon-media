@@ -53,8 +53,8 @@ VIDEOS = {"Reel 5 gestes hiver": (Video(scenes, 24.0, seed=5), 11)}
 stories = [
     ("Story 1 Agenda decembre", [T("DÉCEMBRE", "label", 620), T("Agenda", "title", 760, 0.2),
                                  T("ouvert", "title", 900, 0.35), Ln(1045, 0.6),
-                                 T("Noël : cheveux ou ongles ?", "body", 1135, 0.8),
-                                 T("Votez avec le sondage", "body_s", 1205, 1.0)]),
+                                 T("Cheveux, ongles ou barbe :", "body", 1135, 0.8),
+                                 T("réservez votre look de fête", "body_s", 1205, 1.0)]),
     ("Story 2 J-16 avant Noel", [T("COMPTE À REBOURS", "label", 600), T("J-16", "num", 820, 0.2),
                                  T("avant Noël", "serif", 1125, 0.5),
                                  T("Réservez votre créneau", "body", 1220, 0.8)]),
